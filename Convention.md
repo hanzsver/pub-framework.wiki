@@ -43,7 +43,7 @@
 
 ***
 
-# 03.Issue / PR
+# 03. Issue / PR
 ## Issue
 * 담당자(Assignees)를 명시 할 것
 * Task list 기능을 적극 활용할 것
